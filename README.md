@@ -1,6 +1,6 @@
 # TTS Incremental Blackjack
  A Tabletop Simulator Blackjack Table meant for number enthusiasts.
- Version 4.1
+ Version 4.2
  
  Included is the following:
  - Unnecessarily high denominations of poker chips
